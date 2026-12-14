@@ -1,0 +1,4 @@
+*.exe
+*.o
+*.out
+/even_odd_sum

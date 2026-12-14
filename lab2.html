@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - Lists, Table and Form</title>
+</head>
+<body>
+    <h1>Lab 2: Lists, Table and Web Form</h1>
+    <p><a href="index.html">Home</a> | <a href="lab2.html">Lab 2</a></p>
+    <hr>
+
+    <h2>1. Lists</h2>
+    <h3>Computer Lab Materials (Unordered List)</h3>
+    <ul>
+        <li>Computer</li>
+        <li>Text editor</li>
+        <li>Web browser</li>
+    </ul>
+
+    <h3>Steps to Create a Website (Ordered List)</h3>
+    <ol>
+        <li>Open a text editor.</li>
+        <li>Write the HTML code.</li>
+        <li>Save the file with the .html extension.</li>
+        <li>Open the file in a web browser.</li>
+    </ol>
+
+    <hr>
+    <h2>2. Table</h2>
+    <table border="1" cellpadding="6">
+        <caption>Sample Weekly Practice Plan</caption>
+        <thead>
+            <tr>
+                <th>S.N.</th>
+                <th>Topic</th>
+                <th>Activity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>HTML</td>
+                <td>Monday: Create headings</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Lists and tables</td>
+                <td>Wednesday: Build a table</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Forms</td>
+                <td>Friday: Design a form</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+    <h2>3. HTML Form</h2>
+    <p>This is a practice form. Use example information only.</p>
+    <form onsubmit="document.getElementById('result').textContent = 'Form submitted for practice. No information was sent.'; return false;">
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+        </p>
+        <input type="submit" value="Submit">
+    </form>
+    <p id="result" role="status"></p>
+    <hr>
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
